@@ -1,6 +1,6 @@
-# Module Name
+# Introduction to python and jupyter notebooks
 
-**Session Time:** # minutes
+**Session Time:** 120 minutes
 
 ---
 
