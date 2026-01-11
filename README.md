@@ -94,7 +94,8 @@ Once installed:
 print("Python is ready for data analysis!")
 ```
 If the message prints successfully, your environment is correctly configured.
---
+
+---
 
 ## Introduction to Jupyter Notebooks
 
