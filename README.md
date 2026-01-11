@@ -77,7 +77,7 @@ Python enables analysts and AI practitioners to move efficiently from raw data t
 
 ---
 
-## Setting Up Your Python Environment
+## 1.Setting Up Your Python Environment
 
 ### Step 1: Install Anaconda
 
@@ -107,7 +107,7 @@ If the message prints successfully, your environment is correctly configured.
 
 ---
 
-## Introduction to Jupyter Notebooks
+## 2.Introduction to Jupyter Notebooks
 
 A Jupyter Notebook is an interactive document that combines:
 
@@ -132,7 +132,7 @@ Runs your Python code in the background and manages variables and execution stat
 
 ---
 
-## Working with Code and Markdown Cells
+## 3.Working with Code and Markdown Cells
 
 ### Code Cells
 
@@ -173,7 +173,7 @@ project-name/
 This structure helps keep code, data, and documentation organised and easy to maintain.
 
 ----
-## Version Control with Git and GitHub
+## 4.Version Control with Git and GitHub
 
 You’ll use Git and GitHub to track changes and share your work.
 
@@ -193,7 +193,7 @@ git push -u origin main
 Version control ensures your work is transparent, collaborative, and reproducible.
 
 ---
-## Wrap-Up Reflection
+## 5.Wrap-Up Reflection
 
 - Why is Jupyter Notebook well suited for data analysis workflows?  
 - How does documenting code improve reproducibility?  
