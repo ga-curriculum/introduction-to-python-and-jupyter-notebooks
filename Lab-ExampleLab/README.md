@@ -54,28 +54,58 @@ python-environment-lab/
 
 ## Exercise Overview
 
-Two to three sentence overview about what they will specifically be doing in this lab and their main goal. 
+In this lab, you’ll verify that your Python environment is correctly set up, practise writing and documenting code in Jupyter, and prepare a reproducible project structure. You’ll also initialise version control and publish your work to GitHub.
 
 ### How to Work Through the Lab
 
-1. Steps
-2. For how to
-3. Work through
-4. The lab
-5. etc.
+Inside your notebook, create a code cell and run the following code to verify Python is working:
 
-### Tips for Success 
+```python
+print("Python environment successfully configured!")
+```
+Create a **markdown cell** and add a title and a short description explaining what this notebook does.
 
-- A few tips on how to successfully complete this lab
-- Here
-- and
-- Here
-- Etc.
+Add a second **code cell** where you:
+
+- Assign two variables  
+- Perform a simple calculation  
+- Display the output  
+
+Create the folders `notebooks/` and `data/` if they do not already exist, and move your notebook into the `notebooks/` folder.
+
+Create a simple `README.md` file at the root of the project describing the purpose of this lab.
+
+
+## Version Control and Submission
+
+Open a terminal in your project folder.
+
+Initialise a Git repository:
+
+```bash
+git init
+git add .
+git commit -m "Initial environment setup"
+```
+Create a new repository on GitHub.
+
+Connect your local project to GitHub and push your work:
+
+```bash
+git branch -M main
+git push -u origin main
+```
+
+### Tips for Success
+
+- Run each notebook cell as you go to confirm everything works as expected  
+- Use markdown cells to explain what your code is doing  
+- Save your notebook frequently  
+- Keep your folder structure clean and organised  
+
 
 ## Additional Resources
 
-- Links to resources (like documentation) that could help the learners or extend their learning
-- Here
-- And
-- Here
-- Etc. 
+- **Anaconda Documentation**: https://docs.anaconda.com  
+- **Jupyter Notebook Documentation**: https://jupyter.org/documentation  
+- **GitHub Guides**: https://docs.github.com  
