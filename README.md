@@ -41,7 +41,17 @@ By the end of this module, you’ll be able to:
 - Initialise a Git repository and push your first project to GitHub  
 
 ---
+## Session Breakdown
 
+| Segment | Topic | Duration (minutes) |
+|--------|-------|--------------------|
+| 1 | Environment Setup & Course Orientation | 25 |
+| 2 | Introduction to Jupyter Notebooks | 25 |
+| 3 | Working with Code and Markdown Cells | 30 |
+| 4 | Reproducible Project Structure & Git Basics | 25 |
+| 5 | Wrap-Up & Lab Overview | 15 |
+
+---
 ## What You Will Learn
 
 This module introduces the foundational tools used throughout the course. You’ll focus on environment setup, interactive coding, and documentation to ensure you’re ready to work confidently with Python in later analytical and AI-focused modules.
