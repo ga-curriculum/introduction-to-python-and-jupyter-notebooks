@@ -92,27 +92,107 @@ Once installed:
 
 ```python
 print("Python is ready for data analysis!")
+```
+If the message prints successfully, your environment is correctly configured.
+--
 
+## Introduction to Jupyter Notebooks
+
+A Jupyter Notebook is an interactive document that combines:
+
+- Executable Python code  
+- Formatted text using markdown  
+- Outputs such as tables and visualisations  
+
+This makes notebooks ideal for exploratory analysis, experimentation, and reproducible reporting.
 
 ---
 
-## Theory Section Title
+### Key Interface Elements
 
-Content goes here // continue until you reach the end. Include examples, tables, images (when needed), and code practice / follow alongs. 
+#### Code cells
+Used to write and execute Python code.
+
+#### Markdown cells
+Used to add explanations, headings, lists, links, and documentation.
+
+#### Kernel
+Runs your Python code in the background and manages variables and execution state.
 
 ---
 
-## Wrap-Up Reflection 
-- Reflection question #1
-- Reflection question #2
-- Reflection question #3
+## Working with Code and Markdown Cells
+
+### Code Cells
+
+Use code cells to write and execute Python:
+
+```python
+x = 10
+y = 5
+x + y
+```
+When you run a code cell, the output appears directly below it.
+
+---
+### Markdown Cells
+
+Use markdown cells to document your work:
+
+```markdown
+## My First Analysis
+This notebook explores basic Python operations.
+```
+Clear documentation improves readability, collaboration, and reproducibility.
+
+---
+## Reproducible Workflows and Project Structure
+
+Professional data work relies on reproducibility. In this course, you’ll follow a consistent project structure:
+
+```text
+project-name/
+│
+├── notebooks/
+│   └── analysis.ipynb
+├── data/
+│   └── raw-data.csv
+├── README.md
+```
+This structure helps keep code, data, and documentation organised and easy to maintain.
+
+----
+## Version Control with Git and GitHub
+
+You’ll use Git and GitHub to track changes and share your work.
+
+Initialise a Git repository:
+
+```bash
+git init
+git add .
+git commit -m "Initial project setup"
+```
+Push your project to GitHub:
+
+```bash
+git branch -M main
+git push -u origin main
+ ```
+Version control ensures your work is transparent, collaborative, and reproducible.
+
+---
+## Wrap-Up Reflection
+
+- Why is Jupyter Notebook well suited for data analysis workflows?  
+- How does documenting code improve reproducibility?  
+- What challenges might arise if environments are not properly configured?
 
 ---
 
-## Resources 
+## Resources
 
-- Include links to important resources the learners can reference
-- Link
-- Link
-- Link
-- etc. 
+- **Anaconda Distribution**: https://www.anaconda.com  
+- **Jupyter Documentation**: https://jupyter.org/documentation  
+- **Python Official Documentation**: https://docs.python.org/3/  
+- **GitHub Guides**: https://docs.github.com 
