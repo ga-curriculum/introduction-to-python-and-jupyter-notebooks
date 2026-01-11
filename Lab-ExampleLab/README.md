@@ -58,23 +58,32 @@ In this lab, you’ll verify that your Python environment is correctly set up, p
 
 ### How to Work Through the Lab
 
-Inside your notebook, create a code cell and run the following code to verify Python is working:
+Follow the steps below to complete the lab in order. Run each step as you go to confirm your environment is working correctly.
 
-```python
-print("Python environment successfully configured!")
+1. Verify your Python environment by creating a code cell in Jupyter and running:
+   ```python
+   print("Python environment successfully configured!") ```
+
+2. Create a markdown cell that includes:
+
+- A clear title for the notebook
+- A short description explaining what the notebook does
+
+3. Add a second code cell where you:
+
+- Assign two variables
+- Perform a simple calculation
+- Display the output
+
+4. Create the following folders if they do not already exist:
+
+```text
+notebooks/
+data/
 ```
-Create a **markdown cell** and add a title and a short description explaining what this notebook does.
+5. Move your notebook into the `notebooks/` folder.
 
-Add a second **code cell** where you:
-
-- Assign two variables  
-- Perform a simple calculation  
-- Display the output  
-
-Create the folders `notebooks/` and `data/` if they do not already exist, and move your notebook into the `notebooks/` folder.
-
-Create a simple `README.md` file at the root of the project describing the purpose of this lab.
-
+6. Create a `README.md` file at the root of the project describing the purpose of this lab.
 
 ## Version Control and Submission
 
