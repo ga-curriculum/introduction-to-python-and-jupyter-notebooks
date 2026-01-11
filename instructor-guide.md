@@ -26,6 +26,10 @@ This module introduces learners to Python and Jupyter Notebooks by guiding them 
 - Code cells vs. markdown cells  
 - Reproducible project folder structures  
 - Basic Git and GitHub workflows  
+---
+
+**Timing Note:**  
+The time allocations in this instructor guide mirror the session breakdown in the student README. Timings are approximate and may be adjusted based on cohort needs.
 
 ---
 
