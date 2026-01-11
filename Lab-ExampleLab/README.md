@@ -1,8 +1,8 @@
-# Lab Name
+# Lab: Setting Up Your Python Environment
 
 ## Introduction
 
-Two to three sentences with an introduction to the lab. 
+In this lab, you’ll set up a professional Python environment and create your first Jupyter Notebook. You’ll practise working with code and markdown cells, organise a reproducible project structure, and version your work using Git and GitHub.
 
 ---
 
@@ -10,36 +10,47 @@ Two to three sentences with an introduction to the lab.
 
 By the end of this lab, you'll be able to:
 
-- Learning objective #1
-- Learninb objective #2
-- etc.
+- Install and configure Python and Jupyter Notebook using Anaconda  
+- Create and run a Jupyter Notebook with both code and markdown cells  
+- Organise a clean and reproducible project folder structure  
+- Initialise a Git repository and push your project to GitHub  
 
 ---
 
-## Getting Started 
+## Getting Started
 
 ### Prerequisites
 
 Before beginning this lab, ensure you have:
-- Pre-req here
-- Pre-req here
-- etc.
 
-### Setup Instructions 
-<!-- This should include any source or starter code as well as anything they may need to install. Also include direction if they need to fork or clone the repository of this lab. -->
+- Anaconda installed (Python 3 included)  
+- Access to a GitHub account  
+- Git installed on your local machine  
 
-1. Step
-2. Step
-3. Step
-4. Etc.
+---
+
+### Setup Instructions
+
+1. Open **Anaconda Navigator** and launch **Jupyter Notebook**.  
+2. Create a new folder on your computer named `python-environment-lab`.  
+3. Open this folder in Jupyter Notebook.  
+4. Inside the folder, create a new notebook using **Python 3 (ipykernel)**.  
+5. Rename the notebook to `environment-check.ipynb`.
+
+---
 
 ### Lab Structure
 
-- List the files that should be in this lab
-- Here
-- And
-- Here
-- Etc.
+By the end of this lab, your project should look like this:
+
+```text
+python-environment-lab/
+│
+├── notebooks/
+│   └── environment-check.ipynb
+├── data/
+├── README.md
+```
 
 ## Exercise Overview
 
