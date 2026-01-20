@@ -54,7 +54,7 @@ python-environment-lab/
 
 ## Exercise Overview
 
-In this lab, you’ll verify that your Python environment is correctly set up, practise writing and documenting code in Jupyter, and prepare a reproducible project structure. You’ll also initialise version control and publish your work to GitHub.
+In this lab, you’ll verify that your Python environment is correctly set up, practise writing and documenting code in Jupyter, and prepare a reproducible project structure. You’ll also initialise version control and publish a reproducible project to GitHub.
 
 ### How to Work Through the Lab
 
@@ -104,6 +104,7 @@ Connect your local project to GitHub and push your work:
 git branch -M main
 git push -u origin main
 ```
+A completed lab includes a working Jupyter notebook, a README.md file, and a GitHub repository containing the full project structure.
 
 ### Tips for Success
 
