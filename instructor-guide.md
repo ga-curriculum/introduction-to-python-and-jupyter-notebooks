@@ -53,7 +53,7 @@ The time allocations in this instructor guide mirror the session breakdown in th
 ---
 
 ## 2. Introduction to Jupyter Notebooks
-**(Time: ~20 minutes)**
+**(Time: ~25 minutes)**
 
 - **Purpose:**  
   Introduce Jupyter Notebooks as the primary workspace for analysis and documentation.
@@ -72,7 +72,7 @@ The time allocations in this instructor guide mirror the session breakdown in th
 ---
 
 ## 3. Writing and Documenting Code
-**(Time: ~20 minutes)**
+**(Time: ~25 minutes)**
 
 - **Purpose:**  
   Help learners practise executing simple Python code and documenting it clearly.
@@ -90,7 +90,7 @@ The time allocations in this instructor guide mirror the session breakdown in th
 ---
 
 ## 4. Reproducible Project Structure
-**(Time: ~20 minutes)**
+**(Time: ~30 minutes)**
 
 - **Purpose:**  
   Introduce organisational habits that support scalable and professional data work.
