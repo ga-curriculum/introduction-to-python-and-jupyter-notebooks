@@ -34,7 +34,7 @@ The time allocations in this instructor guide mirror the session breakdown in th
 ---
 
 ## 1. Environment Setup with Anaconda
-**(Time: ~30 minutes)**
+**(Time: ~20 minutes)**
 
 - **Purpose:**  
   Ensure all learners have a working and consistent Python environment before progressing.
@@ -53,7 +53,7 @@ The time allocations in this instructor guide mirror the session breakdown in th
 ---
 
 ## 2. Introduction to Jupyter Notebooks
-**(Time: ~25 minutes)**
+**(Time: ~20 minutes)**
 
 - **Purpose:**  
   Introduce Jupyter Notebooks as the primary workspace for analysis and documentation.
@@ -72,7 +72,7 @@ The time allocations in this instructor guide mirror the session breakdown in th
 ---
 
 ## 3. Writing and Documenting Code
-**(Time: ~25 minutes)**
+**(Time: ~20 minutes)**
 
 - **Purpose:**  
   Help learners practise executing simple Python code and documenting it clearly.
